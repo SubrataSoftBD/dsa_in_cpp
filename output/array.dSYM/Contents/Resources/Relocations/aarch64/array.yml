@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/subrata/Desktop/Learning/CPP/output/array'
+relocations:     []
+...
