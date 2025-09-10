@@ -1,6 +1,7 @@
-50
-10
-3.14157
-3.14156738
-3.14156747
-66
+Int 4
+Long Int 8
+Short Int 2
+Char 1
+Double 8
+Float 4
+Size 2147483591
